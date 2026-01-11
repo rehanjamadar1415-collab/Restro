@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testy Bites</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!--FONT STYLE-->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">"
+</head>
+<body>
+    <!--NAVEBAR-->
+    <nav class="navbar">
+        <div class="container">
+            <!--Logo-->
+            <a href="#" class="logo">Testy Bites
+                <span>.</span>               
+            </a>
+            <!--NAVIGATION LINKS-->
+            <ul class="nav-list">
+                <li>
+                    <a href="#home" class="nav-link" >HOME</a>
+                </li>
+                <li><a href="#about" class="nav-link" >Our Story</a></li>
+                <li><a href="#menu"
+                class="nav-link">MENU</a></li>
+                <li><a href="#contat" class="nav-link" >CONTACT</a></li>
+            </ul>
+                <!--DESKTOP action-->
+                <div class="nav-action">
+                    <!--BOOK table button-->
+                    <a href="#contact" class="btn btn-sm primary">BOOK A TABLE</a>
+                    <!-- Mobile navigation toggle -->
+                <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!--Main Content-->
+    <main>
+    <!--HERO SECTION-->
+        <section class="hero" id="home">
+            <div class="hero-overly"></div>
+            <div class="hero-content container" >
+                <span class="hero-badge">Est 2026</span>
+                <h1 class="hero-title">Authentic Flavors,<br>Fresh Ingridients</h1>
+
+                <p class="hero-subtitle"> Eperien culinary excelance crafted with passion in the heart of mumbai</p>
+
+                    
+                    <!--HERO BUTTONS-->
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn outline">Explore Menu</a>
+                        <a href="#about" class="btn outline">OUR Story</a>
+                        </div>
+                        </div>
+                        </section>
+                        <!--ABOUT SECTION-->
+                        <section id="about" class="section about">
+                            <div class="container" >
+                                <div class="about-grid">
+                                      
+                                    <!--ABOUT IMAGE-->
+                                    <div class="about-image-wrapper">
+                                        <img src="image/intirior.jfif"
+                                        alt="Exquisite Dish"
+                                        class="main-img">
+                                     <!-- Experience badge -->
+                        <div class="experience-badge">
+                            <span class="num">15+</span>
+                            <span class="text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+
+                    <!-- About text -->
+                    <div class="about-text">
+                        <span class="sub-heading">Fine Dining Experience</span>
+                        <h2 class="section-title">Our Culinary Journey</h2>
+                        <p>
+                            Delicious Bites is dedicated to serving fresh, hygienic, and flavorful dishes made from quality ingredients.
+                        </p>
+                        <p>
+                            Located in the heart of Mumbai, we pride ourselves on exceptional service and a warm atmosphere.
+                        </p>
+                        <a href="#menu" class="btn-text">
+                            Discover our specialties <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+</main>
+
+<!-----MENU SECTION-->
+ <section id="menu" class="section-light">
+    <div class="container">
+        <!--SECTON HEADER-->
+        <div class="section-header">
+            <span class="sub-heading">Selection</span>
+            <h2 class="section-title">Form Our Kitchen</h2>
+
+        </div>
+        <!--SEARCH INPUT-->
+        <div class="menu-search">
+            <input
+            type="text"
+            id="searchInput"
+            placeholder="Search dishes"
+            aria-lable="Search menu">
+        </div>
+
+        <!--Category Filters-->
+        <div class="filter-group">
+            <button class="filter-btn active"
+            data-catagory="all">All dishes</button>
+                <button class="filter-btn" data-catagory="stater">Starters</button>
+                <button class="filter-btn" data-catagory="main">Main Cours</button>
+                <button class="filter-btn" data-catagory="desserts">Desserts</button>
+
+        </div>
+        <!--MENU  ITEMS CONTAINER(JS RENDERS HERE)-->
+        <div class="menu-grid" id="menuContainer"></div>
+    </div>
+ </section>
+                                
+                            
+                
+
+
+</html>
