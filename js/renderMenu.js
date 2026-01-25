@@ -1,9 +1,13 @@
-/*=== RENDER MENU===
--dynamicly creates and displys menu cards
--Accepts menu data and target conteiner as patterns===*/
-export function renderMenu(items,conteiner){
-    //clear existing menu items before rendering new ones*/
-    conteiner.innerHtml="";
+/* =========================================================
+   RENDER MENU
+   - Dynamically creates and displays menu cards
+   - Accepts menu data and target container as parameters
+   ========================================================= */
+export function renderMenu(items, container) {
+
+    // Clear existing menu items before rendering new ones
+    container.innerHTML = "";
+    
     // Loop through each menu item
     items.forEach(item => {
 
@@ -30,7 +34,8 @@ export function renderMenu(items,conteiner){
                 >
                     <i class="fas fa-plus"></i> Add to Order
                 </button>
-            </div>`;
+            </div>
+        `;
 
         // Append the menu card to the container
         container.appendChild(article);

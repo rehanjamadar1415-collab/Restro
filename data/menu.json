@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "name": "Sadya",
+    "category": "main",
+    "price": 250,
+    "description": "Sadya is a feast encompassing the length and breadth of vegetarian cuisine. Its spread can go up to 28 dishes at a time. This traditional vegetarian feast of Kerala is among the most favourite delicacies of all who visit our Restaurant",
+    "image": "/assets/image/sadya.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Malabar Chiken Biryani",
+    "category": "main",
+    "price": 350,
+    "description": "Malabar Chicken Biriyani is a non vegetarian rice dish. This delicacy comes from the Malabar region of Kerala is very popular, especially amongst Biriyani lovers.",
+    "image": "/assets/image/Malabar chicken biryani.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Meen Pollichathu",
+    "category": "main",
+    "price": 300,
+    "description": "a traditional, iconic Kerala dish where fish (traditionally Karimeen or Pearl Spot) is marinated in spices, pan-fried, coated in a thick masala, wrapped in a banana leaf, and then grilled or slow-cooked and served with rice",
+    "image": "/assets/image/meen-pollichathu.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Puttu",
+    "category": "starter",
+    "price": 120,
+    "description": "Traditional ragi and rice Puttu(Steamed Rice Cakes).",
+    "image": "/assets/image/puttu.jpg"
+  },
+{
+    "id": 5,
+    "name": "Appam with Stew",
+    "category": "starter",
+    "price": 180,
+    "description": "Soft, fluffy rice pancakes served with aromatic vegetable or chicken stew - a Kerala breakfast classic.",
+    "image": "/assets/image/appam.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Idiyappam",
+    "category": "starter",
+    "price": 130,
+    "description": "Delicate rice noodles steamed to perfection, served with coconut milk or vegetable kurma.",
+    "image": "/assets/image/idiyappam.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Payasam",
+    "category": "dessert",
+    "price": 160,
+    "description": "Traditional Kerala dessert made with rice, milk, jaggery and flavored with cardamom and garnished with cashews and raisins.",
+    "image": "/assets/image/payasam.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Dosa",
+    "category": "starter",
+    "price": 90,
+    "description": "Crispy rice and lentil crepe served with coconut chutney and sambar.",
+    "image": "/assets/image/dosa.jpg"
+  }
+
+]

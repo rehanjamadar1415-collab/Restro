@@ -1,77 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Testy Bites</title>
-    <link rel="stylesheet" href="css/style.css">
-    <!--FONT STYLE-->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Character encoding -->
+    <meta charset="UTF-8" />
+
+    <!-- Responsive viewport for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO description -->
+    <meta name="description" content="Ruchi - Authentic fine dining in Kerela." />
+
+    <!-- Page title -->
+    <title>Ruchi | Authentic Kerela Cuisine</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+SK:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" rel="stylesheet">
+
     <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">"
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!--NAVEBAR-->
+
+    <!-- ================= NAVBAR ================= -->
     <nav class="navbar">
-        <div class="container">
-            <!--Logo-->
-            <a href="#" class="logo">Testy Bites
-                <span>.</span>               
-            </a>
-            <!--NAVIGATION LINKS-->
+        <div class="container nav-container">
+        
+
+            <!-- Logo -->
+            <a href="#" class="logo">Ruchi<span>.</span></a>
+            
+            <!-- Navigation links -->
             <ul class="nav-list">
-                <li>
-                    <a href="#home" class="nav-link" >HOME</a>
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Our Story</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#Contact" class="nav-link">contact</a></li>
+
+                <!-- Mobile-only actions -->
+                <li class="mobile-only">
+                    <div class="mobile-actions">
+
+                        <!-- Book table button for mobile -->
+                        <a href="#Contact" class="btn primary btn-sm">Book a Table</a>
+                    </div>
                 </li>
-                <li><a href="#about" class="nav-link" >Our Story</a></li>
-                <li><a href="#menu"
-                class="nav-link">MENU</a></li>
-                <li><a href="#contat" class="nav-link" >CONTACT</a></li>
             </ul>
-                <!--DESKTOP action-->
-                <div class="nav-action">
-                    <!--BOOK table button-->
-                    <a href="#contact" class="btn btn-sm primary">BOOK A TABLE</a>
-                    <!-- Mobile navigation toggle -->
+            
+            <!-- Desktop actions -->
+            <div class="nav-actions">
+
+                <!-- Book table button -->
+                <a href="#Contact" class="btn btn-sm primary">Book a Table</a>
+
+                <!-- Mobile navigation toggle -->
                 <button class="mobile-nav-toggle" aria-label="Toggle navigation">
                     <i class="fas fa-bars"></i>
                 </button>
             </div>
         </div>
     </nav>
-    <!--Main Content-->
+
+    <!-- ================= MAIN CONTENT ================= -->
     <main>
-    <!--HERO SECTION-->
+
+        <!-- ================= HERO SECTION ================= -->
         <section class="hero" id="home">
-            <div class="hero-overly"></div>
-            <div class="hero-content container" >
-                <span class="hero-badge">Est 2026</span>
-                <h1 class="hero-title">Authentic Flavors,<br>Fresh Ingridients</h1>
+            <div class="hero-overlay"></div>
 
-                <p class="hero-subtitle"> Eperien culinary excelance crafted with passion in the heart of mumbai</p>
+            <div class="hero-content container">
+                <span class="hero-badge">Est. 2026</span>
+                <h1 class="hero-title">Authentic Flavors, <br>Fresh Ingredients</h1>
+                <p class="hero-subtitle">
+                   The Authentic Teste of Kerela Served  on a Leaf.
+                </p>
 
-                    
-                    <!--HERO BUTTONS-->
-                    <div class="hero-buttons">
-                        <a href="#menu" class="btn outline">Explore Menu</a>
-                        <a href="#about" class="btn outline">OUR Story</a>
-                        </div>
-                        </div>
-                        </section>
-                        <!--ABOUT SECTION-->
-                        <section id="about" class="section about">
-                            <div class="container" >
-                                <div class="about-grid">
-                                      
-                                    <!--ABOUT IMAGE-->
-                                    <div class="about-image-wrapper">
-                                        <img src="/assets/image/intirior.jfif"
-                                        alt="Exquisite Dish"
-                                        class="main-img">
-                                     <!-- Experience badge -->
+                <!-- Hero buttons -->
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn primary">Explore Menu</a>
+                    <a href="#about" class="btn outline">Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT SECTION ================= -->
+        <section id="about" class="section about reveal">
+            <div class="container">
+                <div class="about-grid">
+
+                    <!-- About image -->
+                    <div class="about-image-wrapper">
+                        <img src="/assets/image/Ruchi_restaurant_interior.jpg"
+                             alt="Exquisite Dish"
+                             class="main-img">
+
+                        <!-- Experience badge -->
                         <div class="experience-badge">
                             <span class="num">15+</span>
-                            <span class="text">Years of<br>Excellence</span>
+                            <span class="txt">Years of<br>Excellence</span>
                         </div>
                     </div>
 
@@ -80,10 +108,10 @@
                         <span class="sub-heading">Fine Dining Experience</span>
                         <h2 class="section-title">Our Culinary Journey</h2>
                         <p>
-                            Delicious Bites is dedicated to serving fresh, hygienic, and flavorful dishes made from quality ingredients.
+                            Ruchi is dedicated to serving fresh, hygienic, and flavorful dishes made from quality ingredients.
                         </p>
                         <p>
-                            Located in the heart of Mumbai, we pride ourselves on exceptional service and a warm atmosphere.
+                            Located in the heart of Kerela , we pride ourselves on exceptional service and a warm atmosphere.
                         </p>
                         <a href="#menu" class="btn-text">
                             Discover our specialties <i class="fas fa-arrow-right"></i>
@@ -93,47 +121,83 @@
                 </div>
             </div>
         </section>
-</main>
 
-<!-----MENU SECTION-->
- <section id="menu" class="section-light">
-    <div class="container">
-        <!--SECTON HEADER-->
-        <div class="section-header">
-            <span class="sub-heading">Selection</span>
-            <h2 class="section-title">Form Our Kitchen</h2>
+<!-- ================= MENU SECTION ================= -->
+        <section id="menu" class="section light reveal">
+            <div class="container">
 
-        </div>
-        <!--SEARCH INPUT-->
-        <div class="menu-search">
-            <input
-            type="text"
-            id="searchInput"
-            placeholder="Search dishes"
-            aria-lable="Search menu">
-        </div>
+                <!-- Section header -->
+                <div class="section-header">
+                    <span class="sub-heading">Selection</span>
+                    <h2 class="section-title">From Patil's Kitchen</h2>
+                </div>
 
-        <!--Category Filters-->
-        <div class="filter-group">
-            <button class="filter-btn active"
-            data-catagory="all">All dishes</button>
-                <button class="filter-btn" data-catagory="stater">Starters</button>
-                <button class="filter-btn" data-catagory="main">Main Cours</button>
-                <button class="filter-btn" data-catagory="desserts">Desserts</button>
+                <!-- Search input -->
+                <div class="menu-search">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Search dishes..."
+                        aria-label="Search menu"
+                    />
+                </div>
 
-        </div>
-        <!--MENU  ITEMS CONTAINER(JS RENDERS HERE)-->
-        <div class="menu-grid" id="menuContainer"></div>
-    </div>
- </section>
- <!--FOTEER-->
-   <footer class="footer">
+                <!-- Category filters -->
+                <div class="filter-group">
+                    <button class="filter-btn active" data-category="all">All Dishes</button>
+                    <button class="filter-btn" data-category="starter">Starters</button>
+                    <button class="filter-btn" data-category="main">Main Course</button>
+                    <button class="filter-btn" data-category="desserts">Desserts</button>
+                </div>
+
+                <!-- Menu items container (JS renders here) -->
+                <div class="menu-grid" id="menuContainer"></div>
+
+            </div>
+        </section>
+
+        <!-- ================= BOOK TABLE MODAL ================= -->
+        <section>
+            <div class="modal" id="bookTableModal">
+                <div class="modal-content">
+
+                    <!-- Close modal -->
+                    <button class="modal-close" id="closeBookTable">&times;</button>
+
+                    <h2>Book a Table</h2>
+
+                    <!-- Booking form -->
+                    <form class="booking-form">
+                        <input type="text" placeholder="Full Name" required />
+                        <input type="tel" placeholder="Phone Number" required />
+                        <input type="date" required />
+                        <input type="time" required />
+
+                        <select required>
+                            <option value="">Guests</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>4</option>
+                            <option>6+</option>
+                        </select>
+
+                        <button type="submit" class="btn primary">Confirm Booking</button>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer reveal" id="Contact">
         <div class="container footer-grid">
 
             <!-- Brand info -->
             <div class="footer-brand">
-                <h2 class="logo">TB<span>.</span></h2>
-                <p>Crafting moments through flavor since 2026.</p>
+                <h2 class="logo">Ruchi<span>.</span></h2>
+                <p>The Heart of Kerela, 2026.</p>
 
                 <!-- Social icons -->
                 <div class="social-icons">
@@ -149,15 +213,15 @@
                 <a href="#about">About Us</a>
                 <a href="#menu">Menu</a>
                 <a href="#gallery">Gallery</a>
-                <a href="#contact">Reservations</a>
+                <a href="#Contact">Reservations</a>
             </div>
 
             <!-- Contact info -->
-            <div class="footer-contact" id="contact">
+            <div class="footer-contact" id="Contact">
                 <h4>Visit Us</h4>
-                <p><i class="fas fa-map-marker-alt"></i> Nariman Point, Mumbai, India</p>
-                <p><i class="fas fa-phone"></i> +91 23245 43210</p>
-                <p><i class="fas fa-envelope"></i> hello@TestyBite.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Kannur Road near CH Over bridge, Kozhikode, Kerala , India.</p>
+                <p><i class="fas fa-phone"></i> +91 96258 43210</p>
+                <p><i class="fas fa-envelope"></i> hello@Ruchi.com</p>
             </div>
 
         </div>
@@ -165,16 +229,59 @@
         <!-- Footer bottom -->
         <div class="footer-bottom">
             <div class="container">
-                <p>&copy; 2026 Testy Bites. Designed with Excellence.</p>
+                <p>&copy; 2026 THE SOUL OF KERELA SERVED DAILY</p>
             </div>
         </div>
     </footer>
+  
+    
 
-    <!--Main JavaScript file-->
-    <script type="module" src="js/script.js"></script>
-                                
-                            
-                
+    <!-- ================= ORDER MODAL ================= -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content order-modal">
 
+            <!-- Close modal -->
+            <button class="modal-close" id="closeOrder">&times;</button>
 
+            <!-- Selected item details -->
+            <h2 class="order-title" id="orderItemName"></h2>
+            <p class="order-price" id="orderItemPrice"></p>
+
+            <!-- Quantity controls -->
+            <div class="quantity-control">
+                <button class="qty-btn" id="decreaseQty">−</button>
+                <input type="number" id="orderQty" value="1" min="1" />
+                <button class="qty-btn" id="increaseQty">+</button>
+            </div>
+        </div>
+    </div>
+<!--========================DESINER INTRO MODAL========================================-->
+<div class="modal" id="designerModal">
+    <div class="modal-content designer-modal">
+
+    <!--CLOSE buttons-->
+    <button class="modal-close" id="closeDesignerModal">&times;</button>
+    <!--Designer image-->
+    <img 
+    src="/assets/image/"
+    alt="Website Designer"
+    class="designer-img"
+    />
+    <!--Designer message-->
+    <h2 class="desiner-title">Hello </h2>
+    <p class="designer-text">
+        I,<strong>Rehan Jamadar</strong>,proudly designed and
+        devleped this Website
+        with .
+    </p>
+
+    
+    </div>
+</div>
+
+           
+
+</body>
+<!-- Main JavaScript file -->
+    <script type="module" src="/js/script.js"></script>
 </html>

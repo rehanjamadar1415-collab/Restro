@@ -1,40 +1,45 @@
-/* CSS VARIABLES
--Centralaied theme colors, typography,laout & effets
--Easy to maintain and update the design consistentl*/
-:root{
-    /*Primary brand colors*/
-    --primary:#e24f1c;
-    --primery-light:#e07a4a;
-    --seconder:#d99b49;
+/* =========================================================
+   CSS VARIABLES
+   - Centralized theme colors, typography, layout & effects
+   - Easy to maintain and update the design consistently
+   ========================================================= */
+:root {
+    /* Primary brand colors */
+    --primary: #D4410E ;
+    --primary-light: #FFB84D;
+    --secondary: #FF6B35 ;
 
-    /*Text colors*/
-    --text-main:#333333;
-    --text-light:#555555;
+    /* Text colors */
+    --text-main: #2C3E50;
+    --text-light: #7F8C8D;
 
-    /*Background colors*/
-    --bg-light:#fafafa;
-    --bg-section:#f7f7f7;
+    /* Background colors */
+    --bg-light: #FFF9F5;
+    --bg-section: #FFF4EC;
 
-    /*Netural colors*/
-    --white:#ffffff;
-    --dark:#1f1f1f;
+    /* Neutral colors */
+    --white: #ffffff;
+    --dark: #8f080c76;
 
-    /*Shadow for depth*/
-    --shadow-sm:0 4px 12px rgba(0,0,0,0.06);
-    --shadow-md:0 12px 30px rgba(0,0,0,0.12);
+    /* Shadows for depth */
+    --shadow-sm: 0 4px 12px rgba(217, 210, 210, 0.5);
+    --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.9);
 
-    /*Accent helpers*/
-    --accent-strong:var(--primary);
-    --accent-muted:rgba(226,79,28,0.15);
+    /* Accent helpers */
+    --accent-strong: var(--primary);
+    --accent-soft: var(--secondary);
+    --accent-muted: rgba(226, 79, 28, 0.15);
 
-    /*animation & layout helpers*/
-    --transition:all 0.4s cubic-bezier(0.165,0.84,0.44,1);
-    --container-width:1200px;
+    /* Animation & layout helpers */
+    --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    --container-width: 1200px;
 }
 
-/*RESETS BASE STYLES
--Remove browser default spacing
--Ensures consistent box sizing*/
+/* =========================================================
+   RESET & BASE STYLES
+   - Removes browser default spacing
+   - Ensures consistent box sizing
+   ========================================================= */
 * {
     margin: 0;
     padding: 0;
@@ -55,15 +60,19 @@ body {
 }
 
 html, body {
-    overflow-x: hidden;
+  overflow-x: hidden;
 }
 
-/*COMMON UTILITES*/
+
+/* =========================================================
+   COMMON UTILITIES
+   ========================================================= */
+
 /* Centered container with max width */
 .container {
     max-width: var(--container-width);
     margin: 0 auto;
-    padding: 0 2rem;
+    padding: 02rem;
 }
 
 /* Make images responsive */
@@ -78,98 +87,10 @@ a {
     color: inherit;
 }
 
-/*NAVBAR*/
-/*Fixed navigation bar with glass effect*/
-.navbar{
-    background:rgba(255,255,255,0.92);
-    -webkit-backdrop-filter: blur(6px);
-    padding:1.2rem 0;
-    position: fixed;
-    width:100%;
-    z-index:1000;
-    transition:var(--transition);
-}
+/* =========================================================
+   TYPOGRAPHY
+   ========================================================= */
 
-/*Navbar layout*/
-.nav-container{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-}
-
-/*Logo styling*/
-.logo{
-    font-size:2rem;
-    font-family:"Poppins", sans-serif;
-    font-weight:800;
-}
-
-/*Highlight part of logo*/
-.logo span{
-    color:var(--primary);
-}
-
-/*Navigation list layout*/
-.nav-list{
-    display:flex;
-    list-style:none;
-    gap:2.5rem;
-    align-items:center;
-}
-
-/*Indivisuale nav link*/
-.nav-link{
-    font-weight:500;
-    font-size:0.95rem;
-    color: var(--text-main);
-    transition: var(--transition);
-    position: relative;
-}
-
-/* Underline animation on hover */
-.nav-link::after {
-    content: '';
-    position: absolute;
-    bottom: -5px;
-    left: 0;
-    width: 0;
-    height: 2px;
-    background: var(--primary);
-    transition: var(--transition);
-}
-
-/* Expand underline on hover */
-.nav-link:hover::after {
-    width: 100%;
-}
-
-/* Change text color on hover */
-.nav-link:hover {
-    color: var(--primary);
-}
-
-/* Right-side nav actions (button + cart) */
-.nav-actions {
-    display: flex;
-    align-items: center;
-    gap: 1.2rem;
-}
-
-/* Small button inside navbar */
-.nav-actions .btn {
-    padding: 0.55rem 1.1rem;
-    font-size: 0.85rem;
-    border-radius: 8px;
-}
-
-/* Mobile menu button - hidden by default (desktop) */
-.mobile-nav-toggle {
-    display: none;
-    background: none;
-    border: none;
-    font-size: 1.5rem;
-    cursor: pointer;
-}
 /* Headings font styling */
 h1,
 h2,
@@ -200,20 +121,119 @@ h3 {
 .text-left {
     text-align: left;
 }
-Common section spacing */
-.section {
-    padding: 100px 0;
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+
+/* Fixed navigation bar with glass effect */
+.navbar {
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 1.2rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    transition: var(--transition);
 }
-/* HERO SECTION  */
+
+/* Navbar layout */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo styling */
+.logo {
+    font-size: 2rem;
+    font-family:  "Poppins", sans-serif;
+    font-weight: 800;
+}
+
+/* Highlight part of logo */
+.logo span {
+    color: var(--primary);
+}
+
+/* Navigation list layout */
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+/* Individual nav link */
+.nav-link {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    transition: var(--transition);
+    position: relative;
+}
+
+/* Underline animation on hover */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: var(--transition);
+}
+
+/* Expand underline on hover */
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Change text color on hover */
+.nav-link:hover {
+    color: var(--primary);
+}
+
+/* active link style */
+.nav-link.active {
+  color: var(--primary);
+}
+
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Right-side nav actions (button + cart) */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+/* Small button inside navbar */
+.nav-actions .btn {
+  padding: 0.55rem 1.1rem;
+  font-size: 0.85rem;
+  border-radius: 8px;
+}
+
+
+/* =========================================================
+   HERO SECTION
+   ========================================================= */
+
 /* Full-screen hero banner */
 .hero {
     position: relative;
-    height: 100vh; 
+    height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
     background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
-                      url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1350&q=80");
+                      url("/assets/image/Ruchi_kerala_cuisine.jpg");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -252,11 +272,12 @@ Common section spacing */
 
 /* Main hero heading */
 .hero-title {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Poppins',  sans-serif;
     font-size: clamp(3rem, 8vw, 5rem); /* responsive font size */
     line-height: 1.1;
     margin-bottom: 1.5rem;
     color: var(--white);
+
 }
 
 /* Hero description text */
@@ -265,10 +286,43 @@ Common section spacing */
     max-width: 700px;               /* limits text width for readability */
     margin: 0 auto 2.5rem;
     opacity: 0.85;                  /* slightly muted text */
+    font-display: auto ; 
 }
 
 
-/*   BUTTONS  */
+/*hero animation*/
+.hero-content > * {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: heroFeadeUp 0.8s ease forwards;
+}
+
+.hero-badge{animation-delay:0.2s;}
+.hero-content{animation-delay: 0.4s;}
+.hero-subtitle{animation-delay: 0.6s;}
+.hero-buttons{animation-delay: 0.8s;}
+
+
+@keyframes heroFeadeUp {
+    to{
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+}
+
+/*Zoom animation*/
+.hero{
+    animation: heroZoom 8s ease forwards;
+    }
+
+    @keyframes heroZoom{
+        from {background-size: 100%;}
+        to {background-size: 108%;}
+    }
+/* =========================================================
+   BUTTONS
+   ========================================================= */
 
 /* Base button styles */
 .btn {
@@ -290,9 +344,9 @@ Common section spacing */
 
 /* Hover effect for primary button */
 .btn.primary:hover {
-    background: rgba(226, 79, 28, 0.9);
+    background: rgba(244, 12, 12, 0.541);
     transform: translateY(-3px);    /* subtle lift effect */
-    box-shadow: 0 10px 20px rgba(211, 84, 0, 0.3);
+    box-shadow: 0 10px 20px rgba(233, 46, 29, 0.879);
 }
 
 /* Outline style button */
@@ -312,6 +366,16 @@ Common section spacing */
     padding: 10px 20px;
     font-size: 0.85rem;
 }
+
+/* =========================================================
+   ABOUT SECTION
+   ========================================================= */
+
+/* Common section spacing */
+.section {
+    padding: 100px 0;
+}
+
 /* About section grid layout */
 .about-grid {
     display: grid;
@@ -371,49 +435,62 @@ Common section spacing */
     margin-bottom: 1.5rem;
 }
 
+/* ================= SCROLL REVEAL ================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.7s ease;
+}
 
-/*-----MENU SECTION---*/
+.reveal.reveal-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* =========================================================
+   MENU SECTION
+   ========================================================= */
 
-/*Light background section*/
+/* Light background section */
 .light {
-            background: var(--bg-section);
-
-
+    background: var(--bg-section);
 }
 
-/*Section bar wrapper*/
-.menu-search{
-                max-width: 400px; 
-                margin: 0 auto 3rem;
-
+/* Search bar wrapper */
+.menu-search {
+    max-width: 400px;
+    margin: 0 auto 2.5rem;
 }
 
-/*Section input field*/
-.menu-search-input{
-    width:100% ;
-    padding: 14px, 18px;
-    border-radius:50px ;
+/* Search input field */
+.menu-search input {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 50px;
     border: 1px solid #e0e0e0;
     font-size: 0.95rem;
     outline: none;
     transition: var(--transition);
 }
 
-/*Search input focus states*/
-.menu-search-inputfoucs{
-    border-color:var(--primary) ;
-    box-shadow: 0 0 0 3px rgba(226,79,28,0.15);    
+/* Search input focus state */
+.menu-search input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(226, 79, 28, 0.15);
 }
-/*----FILTER BUTTONS---*/
-/*filter button contanier*/
-.filter-group{
+
+/* =========================================================
+   FILTER BUTTONS
+   ========================================================= */
+
+/* Filter button container */
+.filter-group {
     display: flex;
     justify-content: center;
     gap: 1rem;
     margin-bottom: 4rem;
-    flex-wrap: wrap;
-    /*wraps buttons on small screens*/
+    flex-wrap: wrap;                /* wraps buttons on small screens */
 }
+
 /* Individual filter button */
 .filter-btn {
     padding: 10px 24px;
@@ -438,7 +515,9 @@ Common section spacing */
     border-color: var(--primary);
 }
 
-/*---MENU GRID---*/
+/* =========================================================
+   MENU GRID
+   ========================================================= */
 
 /* Grid layout for menu cards */
 .menu-grid {
@@ -449,7 +528,10 @@ Common section spacing */
     margin: 0 auto;               /* centers grid */
 }
 
-/*--MENU CARD---*/
+/* =========================================================
+   MENU CARD
+   ========================================================= */
+
 /* Individual menu item card */
 .menu-card {
     background: var(--white);
@@ -473,8 +555,12 @@ Common section spacing */
     transform: translateY(-10px);
     box-shadow: var(--shadow-md);
 }
- /*----MENU IMAGE---*/
- /* Wrapper for menu image */
+
+/* =========================================================
+   MENU IMAGE
+   ========================================================= */
+
+/* Wrapper for menu image */
 .menu-image-wrapper {
     height: 240px;
     overflow: hidden;             /* crops zoomed image */
@@ -493,7 +579,11 @@ Common section spacing */
 .menu-card:hover img {
     transform: scale(1.1);
 }
-/*----MENU CONTENT---*/
+
+/* =========================================================
+   MENU CONTENT
+   ========================================================= */
+
 /* Content area of menu card */
 .menu-info {
     padding: 1.8rem;
@@ -525,11 +615,26 @@ Common section spacing */
     font-size: 0.95rem;
     margin-bottom: 1.5rem;
     display: -webkit-box;
-    -webkit-line-clamp: 2;         /* limits text to 2 lines */
+    -webkit-line-clamp: 2rem;         /* limits text to 2 lines */
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
-/*==Footer==*/
+
+
+/* Icon rotation (menu + social icons) */
+i {
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover i,
+.social-icons a:hover i {
+  transform: rotate(90deg);
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
 /* Footer background and spacing */
 .footer {
     background: #181818;
@@ -573,3 +678,261 @@ Common section spacing */
     text-align: center;
     font-size: 0.9rem;
 }
+
+/* =========================================================
+   JS-ADDED NAV STATES
+   ========================================================= */
+
+/* Mobile menu active state (added via JS) */
+.nav-list.active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 2rem;
+    box-shadow: var(--shadow-md);
+   box-sizing: border-box;
+}
+
+/* =========================================================
+   MODAL BASE
+   ========================================================= */
+
+/* Full-screen modal overlay */
+.modal {
+  position: fixed;
+  inset: 0;                       /* covers entire viewport */
+  background: rgba(0, 0, 0, 0.6);
+  /* display: none;                  hidden by default */
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  backdrop-filter: blur(4px);
+  display: flex;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+/* Modal content box */
+.modal-content {
+  background: #c67e7e;
+  padding: 2rem;
+  width: 90%;
+  max-width: 420px;
+  /* border-radius: 8px;
+  position: relative; */
+  border-radius: 12px;
+  transform: translateY(40px);
+  transition: 0.3s ease;
+}
+
+/* Show modal when active */
+.modal.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal.active .modal-content {
+  transform: translateY(0);
+}
+
+/* Close button for modal */
+.modal-close {
+  position: absolute;
+  right: 16px;
+  top: 12px;
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Input focus glow */
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(68, 28, 226, 0.25);
+}
+
+/*Booking form layout */
+.booking-form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background:light;
+
+    /*Booking form inputs */
+    .booking-form input,
+    .booking-form select{
+        padding: 10px;
+        border:1px;
+    }
+}
+
+/* =========================================================
+   ORDER MODAL
+   ========================================================= */
+
+/* Modal content specific to order popup */
+.order-modal {
+  text-align: center;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  max-width: 380px;
+  animation: scaleIn 0.25s ease;   /* entry animation */
+}
+
+/* Order modal heading */
+.order-title {
+  font-size: 1.6rem;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 0.25rem;
+}
+
+/* Display price in order modal */
+.order-price {
+  color: var(--primary);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+}
+
+/* =========================================================
+   QUANTITY CONTROL
+   ========================================================= */
+
+/* Quantity input container */
+.quantity-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 1.8rem;
+}
+
+/* Quantity input field */
+.quantity-control input {
+  width: 60px;
+  text-align: center;
+  padding: 8px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Plus / minus buttons */
+.qty-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Utility class for full-width buttons */
+.full-width {
+  width: 100%;
+}
+
+/* =========================================================
+   ANIMATIONS
+   ========================================================= */
+
+/* Scale-in animation used by modal */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================================================
+   MOBILE UTILITIES
+   ========================================================= */
+
+/* Elements visible only on mobile */
+.mobile-only {
+  display: none;
+}
+
+/* Mobile action buttons layout */
+.mobile-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+}
+
+/*==============================================================
+ DESIGNER INTRO MODEL
+ ===============================================================*/
+ .designer-modal{
+    text-align: center;
+    padding: 2.5rem;
+    border-radius: 14px;
+    max-width: 380px;
+    animation: scaleIn 0.3s ease;
+ }
+ /*Designer Photo */
+ /*.designer-photo{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+ }*/
+ .designer-img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 1.2rem;
+    background: #f2f2f2;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+ }
+
+ .designer-img{
+    animation: fadeZoom 0.4s ease;
+ }
+
+
+ @keyframes fadeZoom {
+    from{
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+    
+ }
+
+ /*Designer title*/
+ .designer-title{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+ }
+
+ /*Designer text*/
+ .designer-text {
+    font-size: 0.95rem;
+    color: var(--text-light);
+    line-height: 1.6;
+ }
+
